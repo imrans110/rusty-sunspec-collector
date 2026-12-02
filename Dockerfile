@@ -37,7 +37,7 @@ COPY dist/bin/${TARGETARCH}/collector-app dist/bin/${TARGETARCH}/sunspec-sim /ou
 FROM ${BINARIES} AS binaries
 
 # Shared runtime base.
-FROM debian:bookworm-slim@sha256:7c7b2c966bc9ee8cedfeef67e0e279108992c77681fa595db4a9d65c06ccc587 AS runtime
+FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS runtime
 
 # ca-certificates and libssl3 for Kafka TLS, curl for the health check.
 RUN apt-get update && apt-get install -y --no-install-recommends \
